@@ -1,0 +1,1249 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bolão Mega da Virada 2026 — Fechamento Estratégico (30 Jogos)</title>
+  <style>
+    :root {
+      --bg-dark: #031913;
+      --bg-card: #082920;
+      --bg-card-2: #0c352a;
+      --border: rgba(255, 255, 255, 0.1);
+      --emerald: #10b981;
+      --emerald-soft: rgba(16, 185, 129, 0.16);
+      --gold: #f5b942;
+      --gold-bright: #ffd97d;
+      --gold-soft: rgba(245, 185, 66, 0.16);
+      --text: #f1f7f5;
+      --muted: #9cb8af;
+      --danger: #f87171;
+      --radius: 16px;
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top right, #0b3a2d 0%, var(--bg-dark) 52%);
+      color: var(--text);
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(12px);
+      background: rgba(3, 25, 19, 0.85);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 0;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.1rem;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--gold), #d98a16);
+      color: #091c15;
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      font-size: 0.95rem;
+      box-shadow: 0 0 16px rgba(245, 185, 66, 0.4);
+    }
+
+    nav {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    nav a:hover { color: var(--gold-bright); }
+
+    /* Hero */
+    .hero {
+      padding: 48px 0 32px;
+      text-align: center;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--gold-soft);
+      border: 1px solid rgba(245, 185, 66, 0.4);
+      color: var(--gold-bright);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4.5vw, 3.3rem);
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      margin-bottom: 14px;
+    }
+
+    h1 span {
+      background: linear-gradient(90deg, var(--gold-bright), var(--emerald));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-sub {
+      max-width: 740px;
+      margin: 0 auto 28px;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    /* Countdown */
+    .countdown-box {
+      display: inline-flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-bottom: 30px;
+    }
+
+    .cd-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 18px;
+      min-width: 82px;
+      box-shadow: var(--shadow);
+    }
+
+    .cd-val {
+      font-size: 1.65rem;
+      font-weight: 800;
+      color: var(--gold-bright);
+      font-variant-numeric: tabular-nums;
+      line-height: 1.1;
+    }
+
+    .cd-lbl {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    /* KPI Grid */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-top: 12px;
+    }
+
+    .kpi {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      text-align: left;
+      box-shadow: var(--shadow);
+    }
+
+    .kpi-label { font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+    .kpi-value { font-size: 1.6rem; font-weight: 800; margin: 4px 0; color: #fff; }
+    .kpi-note { font-size: 0.82rem; color: var(--emerald); }
+    .kpi-note.gold { color: var(--gold-bright); }
+
+    /* Sections */
+    section { padding: 40px 0; }
+
+    .sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 22px;
+    }
+
+    h2 {
+      font-size: clamp(1.4rem, 2.6vw, 1.95rem);
+      letter-spacing: -0.02em;
+    }
+
+    .sec-desc { color: var(--muted); font-size: 0.95rem; max-width: 720px; }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 20px;
+    }
+
+    /* Volante Map (01-60) */
+    .volante-grid {
+      display: grid;
+      grid-template-columns: repeat(10, 1fr);
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    @media (max-width: 640px) {
+      .volante-grid { grid-template-columns: repeat(6, 1fr); }
+    }
+
+    .v-cell {
+      position: relative;
+      border-radius: 10px;
+      padding: 10px 4px;
+      text-align: center;
+      font-weight: 700;
+      font-size: 0.95rem;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      color: #69857d;
+      cursor: pointer;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+      user-select: none;
+    }
+
+    .v-cell:hover { transform: translateY(-2px); border-color: rgba(255,255,255,0.35); }
+
+    .v-cell.grp-a {
+      background: linear-gradient(145deg, #0d9468, #065f46);
+      color: #fff;
+      border-color: rgba(16, 185, 129, 0.7);
+      box-shadow: 0 4px 12px rgba(16, 185, 129, 0.25);
+    }
+
+    .v-cell.grp-b {
+      background: linear-gradient(145deg, #e5a324, #a96d08);
+      color: #091712;
+      border-color: rgba(255, 217, 125, 0.8);
+      box-shadow: 0 4px 12px rgba(245, 185, 66, 0.25);
+    }
+
+    .v-cell small {
+      display: block;
+      font-size: 0.63rem;
+      font-weight: 600;
+      opacity: 0.88;
+      margin-top: 2px;
+    }
+
+    .legend {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 0.85rem;
+      margin-top: 14px;
+      color: var(--muted);
+    }
+
+    .dot {
+      display: inline-block;
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+      margin-right: 6px;
+      vertical-align: middle;
+    }
+
+    /* Number Inspector Bar */
+    .inspector-bar {
+      margin-top: 16px;
+      padding: 14px 16px;
+      background: var(--bg-card-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.92rem;
+    }
+
+    /* Balls */
+    .balls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .ball {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 0.88rem;
+      font-variant-numeric: tabular-nums;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #fff;
+    }
+
+    .ball.a { background: linear-gradient(145deg, #10b981, #047857); border-color: #34d399; }
+    .ball.b { background: linear-gradient(145deg, #f5b942, #c78412); color: #0a1914; border-color: #fde68a; }
+    .ball.hit {
+      background: linear-gradient(145deg, #22c55e, #15803d) !important;
+      color: #fff !important;
+      border: 2px solid #fff !important;
+      box-shadow: 0 0 14px rgba(34, 197, 94, 0.8);
+      transform: scale(1.08);
+    }
+
+    /* Buttons & Controls */
+    .btn-row { display: flex; gap: 10px; flex-wrap: wrap; }
+
+    button, .btn {
+      background: var(--bg-card-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 9px 15px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    button:hover { border-color: var(--gold); color: var(--gold-bright); }
+    button.active {
+      background: var(--gold);
+      color: #071b14;
+      border-color: var(--gold);
+    }
+    button.primary {
+      background: linear-gradient(135deg, var(--emerald), #059669);
+      color: #fff;
+      border-color: transparent;
+    }
+    button.primary:hover { filter: brightness(1.1); color: #fff; }
+
+    /* Stats Bars */
+    .chart-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 10px 20px;
+      margin-top: 16px;
+    }
+
+    .bar-row {
+      display: grid;
+      grid-template-columns: 42px 1fr 56px;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.86rem;
+    }
+
+    .bar-track {
+      height: 12px;
+      background: rgba(255, 255, 255, 0.06);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      transition: width 0.35s ease;
+    }
+
+    .bar-fill.a { background: linear-gradient(90deg, #059669, #34d399); }
+    .bar-fill.b { background: linear-gradient(90deg, #d97706, #ffd97d); }
+
+    /* Games Grid */
+    .games-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .game-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: border-color 0.2s ease;
+    }
+
+    .game-card.winner {
+      border-color: #22c55e;
+      background: rgba(16, 185, 129, 0.12);
+    }
+
+    .game-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .badge {
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+    }
+
+    .badge.a { background: var(--emerald-soft); color: #34d399; }
+    .badge.b { background: var(--gold-soft); color: var(--gold-bright); }
+    .badge.win { background: #22c55e; color: #052014; }
+
+    /* Tables */
+    .table-wrap { overflow-x: auto; margin-top: 14px; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+    }
+
+    th, td {
+      padding: 10px 12px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      color: var(--muted);
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    tr:hover td { background: rgba(255, 255, 255, 0.02); }
+
+    /* Checker mini grid */
+    .mini-grid {
+      display: grid;
+      grid-template-columns: repeat(10, 1fr);
+      gap: 6px;
+      margin-top: 12px;
+    }
+
+    @media (max-width: 640px) {
+      .mini-grid { grid-template-columns: repeat(6, 1fr); }
+    }
+
+    .mini-num {
+      padding: 8px 4px;
+      border-radius: 8px;
+      text-align: center;
+      font-weight: 700;
+      font-size: 0.86rem;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .mini-num.selected {
+      background: var(--gold);
+      color: #061c14;
+      border-color: #fff;
+      box-shadow: 0 0 12px rgba(245, 185, 66, 0.5);
+    }
+
+    /* Inputs */
+    select {
+      background: var(--bg-dark);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 0.95rem;
+      width: 100%;
+    }
+
+    .insight-list {
+      display: grid;
+      gap: 10px;
+      margin-top: 12px;
+      font-size: 0.92rem;
+      color: #d7ebe4;
+    }
+
+    .insight-item {
+      background: rgba(255,255,255,0.03);
+      border-left: 3px solid var(--gold);
+      padding: 10px 14px;
+      border-radius: 0 10px 10px 0;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      background: var(--emerald);
+      color: #032016;
+      font-weight: 800;
+      padding: 12px 18px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+      transition: all 0.25s ease;
+      z-index: 100;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 44px;
+      margin-top: 30px;
+      color: var(--muted);
+      font-size: 0.84rem;
+      text-align: center;
+    }
+
+    @media print {
+      header, nav, .no-print, #conferidor { display: none !important; }
+      body { background: #fff; color: #000; }
+      .card, .game-card, .kpi { background: #fff; border: 1px solid #ccc; box-shadow: none; color: #000; }
+      .ball { border: 1px solid #333; color: #000 !important; background: #eee !important; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container nav-wrap">
+    <div class="brand">
+      <div class="brand-badge">MV</div>
+      <span>Bolão Mega da Virada 2026</span>
+    </div>
+    <nav>
+      <a href="#visao">Mapa do Volante</a>
+      <a href="#estatisticas">Estatísticas</a>
+      <a href="#jogos">Os 30 Jogos</a>
+      <a href="#conferidor">Conferidor &amp; Backtest</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="pill">Concurso Especial • Prêmio Estimado +R$ 1 Bilhão</div>
+    <h1>Bolão Estratégico <span>Mega da Virada 2026</span></h1>
+    <p class="hero-sub">
+      Dois fechamentos matemáticos disjuntos de <strong>15 dezenas em 15 jogos de 7 números</strong> cada,
+      com garantia de <strong>Quadra</strong> condicionada ao acerto das 6 dezenas dentro de um dos conjuntos.
+    </p>
+
+    <div class="countdown-box" aria-label="Contagem regressiva para o sorteio">
+      <div class="cd-item"><div class="cd-val" id="cd-days">--</div><div class="cd-lbl">Dias</div></div>
+      <div class="cd-item"><div class="cd-val" id="cd-hours">--</div><div class="cd-lbl">Horas</div></div>
+      <div class="cd-item"><div class="cd-val" id="cd-mins">--</div><div class="cd-lbl">Minutos</div></div>
+      <div class="cd-item"><div class="cd-val" id="cd-secs">--</div><div class="cd-lbl">Segundos</div></div>
+    </div>
+    <p style="font-size:0.82rem; color:var(--muted); margin-bottom:24px;">
+      Apostas até <strong>31/12/2026 às 22h00</strong> • Sorteio previsto para <strong>01/01/2027 às 11h00</strong> (Horário de Brasília)
+    </p>
+
+    <div class="kpi-grid">
+      <div class="kpi">
+        <div class="kpi-label">Dezenas Cobertas</div>
+        <div class="kpi-value">30 / 60</div>
+        <div class="kpi-note">50% exato do volante (0 repetições entre grupos)</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Total de Volantes</div>
+        <div class="kpi-value">30 Jogos</div>
+        <div class="kpi-note gold">7 dezenas cada • Equivale a 210 jogos simples</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Garantia do Fechamento</div>
+        <div class="kpi-value">Quadra (4+)</div>
+        <div class="kpi-note">Se as 6 sorteadas caírem em um dos grupos de 15</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Investimento Total</div>
+        <div class="kpi-value">R$ 1.260,00</div>
+        <div class="kpi-note gold">R$ 42,00 por jogo de 7 dezenas (R$ 630/grupo)</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAPA DO VOLANTE -->
+  <section id="visao">
+    <div class="sec-head">
+      <div>
+        <h2>Mapa Visual do Volante (01 a 60)</h2>
+        <p class="sec-desc">Clique em qualquer dezena abaixo para ver seu histórico completo na Mega-Sena, na Mega da Virada e em quantos jogos do bolão ela aparece.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="volante-grid" id="volante-map"></div>
+      <div class="legend">
+        <span><i class="dot" style="background:#10b981;"></i><strong>Grupo A (15 dezenas):</strong> 07, 08, 11, 12, 13, 15, 17, 22, 26, 27, 30, 37, 38, 47, 60</span>
+        <span><i class="dot" style="background:#f5b942;"></i><strong>Grupo B (15 dezenas):</strong> 01, 05, 10, 19, 24, 33, 39, 42, 43, 44, 51, 53, 55, 56, 58</span>
+        <span><i class="dot" style="background:rgba(255,255,255,0.12);"></i>Fora do bolão (30 dezenas)</span>
+      </div>
+      <div class="inspector-bar" id="inspector-bar">
+        <span>Selecione uma dezena no volante acima para inspecionar os dados históricos dela.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESTATÍSTICAS -->
+  <section id="estatisticas">
+    <div class="sec-head">
+      <div>
+        <h2>Raio-X Estatístico: Bolão vs. História da Mega</h2>
+        <p class="sec-desc">Dados reais consolidados do Concurso 1 (1996) ao Concurso 3089 (22/11/2026), além das 17 edições da Mega da Virada (2009–2025) e dos 135 sorteios de 2026.</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3 style="margin-bottom:12px;">Comparativo: Grupo A vs. Grupo B</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Métrica</th>
+                <th style="color:#34d399;">Grupo A</th>
+                <th style="color:var(--gold-bright);">Grupo B</th>
+                <th>Bolão Total</th>
+              </tr>
+            </thead>
+            <tbody id="group-compare-body"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 style="margin-bottom:8px;">Curiosidades &amp; Inteligência dos Números</h3>
+        <div class="insight-list">
+          <div class="insight-item">
+            <strong>Elite da Mega da Virada no Grupo B:</strong> Contém os <strong>3 maiores campeões da história da Virada</strong>: <code>10</code> (5x), <code>33</code> (5x, incluindo a Virada 2025) e <code>05</code> (4x), além de <code>56</code> e <code>58</code> (3x cada).
+          </div>
+          <div class="insight-item">
+            <strong>Pódio Histórico da Mega-Sena (1996–2026):</strong> O Grupo B reúne exatamente o <strong>Top 3 de todos os tempos</strong>: <code>10</code> (364x), <code>53</code> (350x) e <code>05</code> (337x).
+          </div>
+          <div class="insight-item">
+            <strong>Motores de 2026 no Grupo A:</strong> O Grupo A traz dezenas muito aquecidas em 2026, lideradas por <code>27</code> (21x no ano), <code>17</code> (18x) e <code>30</code> (17x), além da contrária <code>26</code> (a menos sorteada da história entre as 30 escolhidas, com 250x).
+          </div>
+          <div class="insight-item">
+            <strong>Todas as 5 Dezenas Gêmeas Presentes:</strong> O bolão fecha todas as dezenas de dígitos duplos do volante: <code>11</code> e <code>22</code> (Grupo A) + <code>33</code>, <code>44</code> e <code>55</code> (Grupo B).
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:20px;">
+      <div class="sec-head" style="margin-bottom:10px;">
+        <div>
+          <h3>Ranking das 30 Dezenas do Bolão</h3>
+          <p class="sec-desc">Ordene para comparar frequência histórica, desempenho na Mega da Virada, ritmo em 2026 ou peso dentro dos 30 jogos.</p>
+        </div>
+        <div class="btn-row">
+          <button class="active" data-sort="allTime">Histórico Geral</button>
+          <button data-sort="virada">Mega da Virada</button>
+          <button data-sort="y2026">Em 2026</button>
+          <button data-sort="inBolao">Presença nos Jogos</button>
+        </div>
+      </div>
+      <div class="chart-list" id="stats-chart"></div>
+      <p style="font-size:0.78rem; color:var(--muted); margin-top:16px;">
+        Nota matemática: Todos os números têm exatamente a mesma probabilidade (1/60 por extração) em cada novo sorteio. As estatísticas históricas servem para análise descritiva e acompanhamento.
+      </p>
+    </div>
+  </section>
+
+  <!-- OS 30 JOGOS -->
+  <section id="jogos">
+    <div class="sec-head">
+      <div>
+        <h2>Os 30 Jogos do Fechamento</h2>
+        <p class="sec-desc">Cada jogo possui 7 dezenas marcadas (custo unitário de R$ 42,00, cobrindo 7 combinações simples de 6 dezenas).</p>
+      </div>
+      <div class="btn-row no-print">
+        <button class="active" data-filter="all">Todos (30)</button>
+        <button data-filter="A">Grupo A (15)</button>
+        <button data-filter="B">Grupo B (15)</button>
+        <button onclick="copyGames('A')">Copiar A</button>
+        <button onclick="copyGames('B')">Copiar B</button>
+        <button class="primary" onclick="copyGames('ALL')">Copiar Todos</button>
+        <button onclick="window.print()">Imprimir</button>
+      </div>
+    </div>
+
+    <div class="games-grid" id="games-grid"></div>
+  </section>
+
+  <!-- CONFERIDOR & BACKTEST -->
+  <section id="conferidor">
+    <div class="sec-head">
+      <div>
+        <h2>Conferidor em Tempo Real &amp; Backtest da Virada</h2>
+        <p class="sec-desc">Clique em <strong>6 dezenas</strong> para simular um sorteio (ou carregue qualquer Mega da Virada oficial de 2009 a 2025). O sistema aplica a tabela oficial da Caixa para jogos de 7 dezenas (4 acertos = 3 Quadras; 5 acertos = 2 Quinas + 5 Quadras; 6 acertos = 1 Sena + 6 Quinas).</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;">
+          <h3>Escolha 6 dezenas (<span id="sel-count">0</span>/6)</h3>
+          <div class="btn-row">
+            <button onclick="randomTestDraw()">Sorteio Aleatório</button>
+            <button onclick="clearTestDraw()">Limpar</button>
+          </div>
+        </div>
+        <div class="mini-grid" id="checker-grid"></div>
+
+        <div style="margin-top:16px;">
+          <label for="virada-select" style="display:block; font-size:0.84rem; color:var(--muted); margin-bottom:6px;">
+            Ou carregue um resultado oficial da Mega da Virada:
+          </label>
+          <select id="virada-select">
+            <option value="">-- Selecionar edição (2009 a 2025) --</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Resultado da Conferência nos 30 Jogos</h3>
+        <div id="checker-summary" style="margin-top:14px; color:var(--muted);">
+          Selecione 6 dezenas ao lado ou escolha um concurso anterior da Mega da Virada para conferir instantaneamente.
+        </div>
+
+        <hr style="border:none; border-top:1px solid var(--border); margin:20px 0;">
+
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;">
+          <div>
+            <h4>Backtest Completo (2009–2025)</h4>
+            <p style="font-size:0.82rem; color:var(--muted);">Como este bolão teria se saído em todas as 17 Mega da Virada?</p>
+          </div>
+          <button class="primary" onclick="runBacktest()">Rodar Backtest (17 Anos)</button>
+        </div>
+        <div class="table-wrap" id="backtest-result" style="max-height:290px; overflow-y:auto;"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p><strong>Bolão Mega da Virada 2026</strong> • Fechamentos 15-7-4-6 (Grupo A + Grupo B)</p>
+    <p style="margin-top:6px;">
+      Estatísticas atualizadas até o concurso 3089 da Mega-Sena (22/11/2026) e edições 2009–2025 da Mega da Virada.
+      Jogue com responsabilidade. Loteria é entretenimento e depende de sorte.
+    </p>
+  </div>
+</footer>
+
+<div class="toast" id="toast">Copiado!</div>
+
+<script>
+  // ====== DADOS DO BOLÃO ======
+  const GROUP_A_VARS = [7, 8, 11, 12, 13, 15, 17, 22, 26, 27, 30, 37, 38, 47, 60];
+  const GROUP_B_VARS = [1, 5, 10, 19, 24, 33, 39, 42, 43, 44, 51, 53, 55, 56, 58];
+
+  const GAMES_A = [
+    [7, 12, 15, 22, 27, 37, 60],
+    [8, 12, 13, 22, 26, 30, 47],
+    [7, 8, 26, 30, 37, 47, 60],
+    [7, 8, 11, 13, 27, 47, 60],
+    [7, 15, 17, 26, 38, 47, 60],
+    [11, 15, 22, 26, 30, 47, 60],
+    [17, 22, 27, 30, 38, 47, 60],
+    [8, 11, 13, 22, 26, 27, 38],
+    [7, 11, 12, 13, 22, 26, 37],
+    [13, 15, 17, 27, 30, 37, 47],
+    [7, 11, 17, 27, 30, 37, 38],
+    [7, 8, 11, 12, 37, 38, 47],
+    [7, 12, 13, 15, 30, 38, 60],
+    [8, 13, 15, 17, 37, 38, 60],
+    [7, 8, 12, 17, 22, 26, 27]
+  ];
+
+  const GAMES_B = [
+    [1, 19, 24, 33, 44, 53, 56],
+    [10, 24, 33, 42, 44, 51, 58],
+    [33, 39, 43, 44, 55, 56, 58],
+    [1, 5, 10, 33, 39, 43, 51],
+    [5, 19, 24, 43, 51, 53, 56],
+    [5, 24, 44, 53, 55, 56, 58],
+    [1, 24, 33, 42, 43, 53, 58],
+    [5, 19, 24, 33, 42, 43, 55],
+    [10, 24, 39, 42, 43, 53, 56],
+    [10, 19, 24, 33, 39, 55, 56],
+    [5, 10, 19, 42, 44, 53, 58],
+    [1, 10, 19, 43, 44, 51, 58],
+    [5, 19, 33, 39, 42, 51, 58],
+    [1, 10, 42, 51, 55, 56, 58],
+    [1, 24, 39, 43, 51, 53, 55]
+  ];
+
+  const ALL_GAMES = [
+    ...GAMES_A.map((nums, idx) => ({ id: `A${String(idx + 1).padStart(2, '0')}`, group: 'A', nums })),
+    ...GAMES_B.map((nums, idx) => ({ id: `B${String(idx + 1).padStart(2, '0')}`, group: 'B', nums }))
+  ];
+
+  // ====== DADOS HISTÓRICOS OFICIAIS ======
+  const VIRADA_HISTORY = [
+    { year: 2025, nums: [9, 13, 21, 32, 33, 59], prize: "R$ 1,09 bi" },
+    { year: 2024, nums: [1, 17, 19, 29, 50, 57], prize: "R$ 635,4 mi" },
+    { year: 2023, nums: [21, 24, 33, 41, 48, 56], prize: "R$ 588,8 mi" },
+    { year: 2022, nums: [4, 5, 10, 34, 58, 59], prize: "R$ 541,9 mi" },
+    { year: 2021, nums: [12, 15, 23, 32, 33, 46], prize: "R$ 378,1 mi" },
+    { year: 2020, nums: [17, 20, 22, 35, 41, 42], prize: "R$ 325,2 mi" },
+    { year: 2019, nums: [3, 35, 38, 40, 57, 58], prize: "R$ 304,2 mi" },
+    { year: 2018, nums: [5, 10, 12, 18, 25, 33], prize: "R$ 302,5 mi" },
+    { year: 2017, nums: [3, 6, 10, 17, 34, 37], prize: "R$ 306,7 mi" },
+    { year: 2016, nums: [5, 11, 22, 24, 51, 53], prize: "R$ 220,9 mi" },
+    { year: 2015, nums: [2, 18, 31, 42, 51, 56], prize: "R$ 246,5 mi" },
+    { year: 2014, nums: [1, 5, 11, 16, 20, 56], prize: "R$ 263,2 mi" },
+    { year: 2013, nums: [20, 30, 36, 38, 47, 53], prize: "R$ 224,6 mi" },
+    { year: 2012, nums: [14, 32, 33, 36, 41, 52], prize: "R$ 244,7 mi" },
+    { year: 2011, nums: [3, 4, 29, 36, 45, 55], prize: "R$ 177,6 mi" },
+    { year: 2010, nums: [2, 10, 34, 37, 43, 50], prize: "R$ 194,3 mi" },
+    { year: 2009, nums: [10, 27, 40, 46, 49, 58], prize: "R$ 144,9 mi" }
+  ];
+
+  // Frequência em 2026 (135 concursos: 2955 a 3089, até 22/11/2026)
+  const FREQ_2026 = {
+    1:13, 2:14, 3:11, 4:13, 5:15, 6:23, 7:13, 8:10, 9:15, 10:19,
+    11:14, 12:6, 13:12, 14:18, 15:12, 16:16, 17:18, 18:14, 19:10, 20:11,
+    21:16, 22:16, 23:16, 24:14, 25:11, 26:7, 27:21, 28:15, 29:11, 30:17,
+    31:13, 32:14, 33:13, 34:5, 35:16, 36:16, 37:13, 38:15, 39:13, 40:16,
+    41:11, 42:16, 43:20, 44:14, 45:11, 46:12, 47:13, 48:14, 49:12, 50:11,
+    51:9, 52:11, 53:14, 54:9, 55:10, 56:10, 57:11, 58:21, 59:11, 60:15
+  };
+
+  // Frequência histórica geral nas 30 dezenas do bolão (Concursos 1 a 3089 - 22/11/2026)
+  const FREQ_ALL_TIME = {
+    1:301, 5:337, 7:289, 8:303, 10:364, 11:325, 12:285, 13:316, 15:276, 17:330,
+    19:297, 22:279, 24:310, 26:250, 27:333, 30:329, 33:329, 37:334, 38:331, 39:297,
+    42:327, 43:328, 44:324, 47:294, 51:310, 53:350, 55:265, 56:320, 58:303, 60:298
+  };
+
+  const VIRADA_FREQ = {};
+  for (let i = 1; i <= 60; i++) VIRADA_FREQ[i] = 0;
+  VIRADA_HISTORY.forEach(ed => ed.nums.forEach(n => VIRADA_FREQ[n]++));
+
+  const BOLAO_FREQ = {};
+  for (let i = 1; i <= 60; i++) BOLAO_FREQ[i] = 0;
+  ALL_GAMES.forEach(g => g.nums.forEach(n => BOLAO_FREQ[n]++));
+
+  const pad = n => String(n).padStart(2, '0');
+  const getGroup = n => GROUP_A_VARS.includes(n) ? 'A' : (GROUP_B_VARS.includes(n) ? 'B' : null);
+
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    setTimeout(() => t.classList.remove('show'), 2300);
+  }
+
+  // ====== COUNTDOWN ======
+  function updateCountdown() {
+    const target = new Date('2027-01-01T11:00:00-03:00').getTime();
+    const diff = Math.max(0, target - Date.now());
+    const d = Math.floor(diff / 86400000);
+    const h = Math.floor((diff % 86400000) / 3600000);
+    const m = Math.floor((diff % 3600000) / 60000);
+    const s = Math.floor((diff % 60000) / 1000);
+    document.getElementById('cd-days').textContent = pad(d);
+    document.getElementById('cd-hours').textContent = pad(h);
+    document.getElementById('cd-mins').textContent = pad(m);
+    document.getElementById('cd-secs').textContent = pad(s);
+  }
+  updateCountdown();
+  setInterval(updateCountdown, 1000);
+
+  // ====== MAPA DO VOLANTE ======
+  function renderVolanteMap() {
+    const wrap = document.getElementById('volante-map');
+    wrap.innerHTML = '';
+    for (let n = 1; n <= 60; n++) {
+      const grp = getGroup(n);
+      const cell = document.createElement('div');
+      cell.className = 'v-cell' + (grp === 'A' ? ' grp-a' : grp === 'B' ? ' grp-b' : '');
+      cell.innerHTML = `${pad(n)}<small>${grp ? grp + ' • ' + BOLAO_FREQ[n] + 'x' : '—'}</small>`;
+      cell.onclick = () => inspectNumber(n);
+      wrap.appendChild(cell);
+    }
+  }
+
+  function inspectNumber(n) {
+    const grp = getGroup(n);
+    const bar = document.getElementById('inspector-bar');
+    const hist = FREQ_ALL_TIME[n] ? `${FREQ_ALL_TIME[n]} vezes` : 'Fora dos 30 números do bolão';
+    const vir = VIRADA_FREQ[n];
+    const y26 = FREQ_2026[n];
+    const inGames = ALL_GAMES.filter(g => g.nums.includes(n)).map(g => g.id);
+    const statusBadge = grp
+      ? `<span class="badge ${grp.toLowerCase()}">Grupo ${grp}</span>`
+      : `<span class="badge" style="background:rgba(255,255,255,0.08); color:var(--muted);">Não escolhida</span>`;
+
+    bar.innerHTML = `
+      <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+        <span class="ball ${grp ? grp.toLowerCase() : ''}">${pad(n)}</span>
+        ${statusBadge}
+        <span><strong>Histórico Geral:</strong> ${hist}</span> •
+        <span><strong>Mega da Virada:</strong> ${vir}x</span> •
+        <span><strong>Em 2026:</strong> ${y26}x</span>
+      </div>
+      <div style="color:var(--muted); font-size:0.84rem;">
+        ${inGames.length ? `Presente em <strong>${inGames.length} jogos</strong> (${inGames.join(', ')})` : 'Dezena reserva fora deste fechamento'}
+      </div>
+    `;
+  }
+
+  // ====== COMPARATIVO DE GRUPOS ======
+  function renderGroupComparison() {
+    const calcStats = (vars) => {
+      const histSum = vars.reduce((s, n) => s + FREQ_ALL_TIME[n], 0);
+      const virSum = vars.reduce((s, n) => s + VIRADA_FREQ[n], 0);
+      const y26Sum = vars.reduce((s, n) => s + FREQ_2026[n], 0);
+      const even = vars.filter(n => n % 2 === 0).length;
+      const odd = vars.length - even;
+      const low = vars.filter(n => n <= 30).length;
+      const high = vars.length - low;
+      return { histAvg: (histSum / vars.length).toFixed(1), virSum, y26Sum, even, odd, low, high };
+    };
+
+    const a = calcStats(GROUP_A_VARS);
+    const b = calcStats(GROUP_B_VARS);
+    const tot = calcStats([...GROUP_A_VARS, ...GROUP_B_VARS]);
+
+    const rows = [
+      ['Média de sorteios (1996–2026)', `${a.histAvg}x`, `${b.histAvg}x`, `${tot.histAvg}x`],
+      ['Aparições na Mega da Virada (2009–2025)', `${a.virSum} ocorrências`, `${b.virSum} ocorrências`, `${tot.virSum} ocorrências`],
+      ['Aparições em 2026 (135 concursos)', `${a.y26Sum} ocorrências`, `${b.y26Sum} ocorrências`, `${tot.y26Sum} ocorrências`],
+      ['Pares / Ímpares', `${a.even}P / ${a.odd}I`, `${b.even}P / ${b.odd}I`, `${tot.even}P / ${tot.odd}I`],
+      ['Baixas (01–30) / Altas (31–60)', `${a.low}B / ${a.high}A`, `${b.low}B / ${b.high}A`, `${tot.low}B / ${tot.high}A`]
+    ];
+
+    document.getElementById('group-compare-body').innerHTML = rows
+      .map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td><strong>${r[3]}</strong></td></tr>`)
+      .join('');
+  }
+
+  // ====== GRÁFICO DE RANKING ======
+  let currentSort = 'allTime';
+  function renderStatsChart(sortBy = 'allTime') {
+    currentSort = sortBy;
+    const nums = [...GROUP_A_VARS, ...GROUP_B_VARS].map(n => ({
+      n,
+      grp: getGroup(n),
+      allTime: FREQ_ALL_TIME[n],
+      virada: VIRADA_FREQ[n],
+      y2026: FREQ_2026[n],
+      inBolao: BOLAO_FREQ[n]
+    }));
+
+    nums.sort((x, y) => y[sortBy] - x[sortBy] || x.n - y.n);
+    const maxVal = Math.max(...nums.map(item => item[sortBy]), 1);
+
+    const chart = document.getElementById('stats-chart');
+    chart.innerHTML = nums.map(item => {
+      const val = item[sortBy];
+      const pct = Math.round((val / maxVal) * 100);
+      const cls = item.grp.toLowerCase();
+      return `
+        <div class="bar-row">
+          <div style="display:flex; align-items:center; gap:4px; font-weight:800;">
+            <span style="color:${item.grp==='A' ? '#34d399' : '#ffd97d'};">${pad(item.n)}</span>
+          </div>
+          <div class="bar-track" title="Grupo ${item.grp} | Geral: ${item.allTime}x | Virada: ${item.virada}x | 2026: ${item.y2026}x">
+            <div class="bar-fill ${cls}" style="width:${pct}%"></div>
+          </div>
+          <div style="text-align:right; color:var(--muted); font-variant-numeric:tabular-nums;">
+            ${val}${sortBy === 'inBolao' ? ' jg' : 'x'}
+          </div>
+        </div>
+      `;
+    }).join('');
+  }
+
+  document.querySelectorAll('[data-sort]').forEach(btn => {
+    btn.onclick = () => {
+      document.querySelectorAll('[data-sort]').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      renderStatsChart(btn.dataset.sort);
+    };
+  });
+
+  // ====== OS 30 JOGOS ======
+  let currentFilter = 'all';
+  let selectedDraw = [];
+
+  function renderGames() {
+    const grid = document.getElementById('games-grid');
+    const list = ALL_GAMES.filter(g => currentFilter === 'all' || g.group === currentFilter);
+
+    grid.innerHTML = list.map(g => {
+      const hits = selectedDraw.length ? g.nums.filter(n => selectedDraw.includes(n)) : [];
+      const even = g.nums.filter(n => n % 2 === 0).length;
+      const sum = g.nums.reduce((a, b) => a + b, 0);
+      const isWin = hits.length >= 4;
+      let winTag = '';
+      if (hits.length === 6) winTag = '<span class="badge win">SENA! (1S + 6Q)</span>';
+      else if (hits.length === 5) winTag = '<span class="badge win">QUINA! (2Q + 5Qd)</span>';
+      else if (hits.length === 4) winTag = '<span class="badge win">QUADRA! (3Qd)</span>';
+      else if (selectedDraw.length === 6) winTag = `<span style="color:var(--muted);">${hits.length} acerto(s)</span>`;
+
+      return `
+        <div class="game-card ${isWin ? 'winner' : ''}">
+          <div class="game-top">
+            <div>
+              <strong>Jogo #${g.id}</strong>
+              <span class="badge ${g.group.toLowerCase()}" style="margin-left:6px;">Grupo ${g.group}</span>
+            </div>
+            <div>${winTag || `${even}P/${7 - even}I • Soma ${sum}`}</div>
+          </div>
+          <div class="balls">
+            ${g.nums.map(n => {
+              const hitCls = hits.includes(n) ? ' hit' : '';
+              return `<span class="ball ${g.group.toLowerCase()}${hitCls}">${pad(n)}</span>`;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }).join('');
+  }
+
+  document.querySelectorAll('[data-filter]').forEach(btn => {
+    btn.onclick = () => {
+      document.querySelectorAll('[data-filter]').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      currentFilter = btn.dataset.filter;
+      renderGames();
+    };
+  });
+
+  function copyGames(which) {
+    const subset = which === 'ALL' ? ALL_GAMES : ALL_GAMES.filter(g => g.group === which);
+    const text = subset.map(g => `${g.id}: ${g.nums.map(pad).join(' ')}`).join('\n');
+    navigator.clipboard.writeText(text).then(() => showToast(`Jogos (${which}) copiados!`));
+  }
+
+  // ====== CONFERIDOR & BACKTEST ======
+  function renderCheckerGrid() {
+    const grid = document.getElementById('checker-grid');
+    grid.innerHTML = '';
+    for (let n = 1; n <= 60; n++) {
+      const cell = document.createElement('div');
+      cell.className = 'mini-num' + (selectedDraw.includes(n) ? ' selected' : '');
+      cell.textContent = pad(n);
+      cell.onclick = () => toggleCheckerNum(n);
+      grid.appendChild(cell);
+    }
+    document.getElementById('sel-count').textContent = selectedDraw.length;
+  }
+
+  function toggleCheckerNum(n) {
+    if (selectedDraw.includes(n)) {
+      selectedDraw = selectedDraw.filter(x => x !== n);
+    } else {
+      if (selectedDraw.length >= 6) {
+        showToast('Máximo de 6 dezenas! Limpe ou desmarque uma.');
+        return;
+      }
+      selectedDraw.push(n);
+      selectedDraw.sort((a, b) => a - b);
+    }
+    document.getElementById('virada-select').value = '';
+    renderCheckerGrid();
+    evaluateDraw();
+    renderGames();
+  }
+
+  function clearTestDraw() {
+    selectedDraw = [];
+    document.getElementById('virada-select').value = '';
+    renderCheckerGrid();
+    evaluateDraw();
+    renderGames();
+  }
+
+  function randomTestDraw() {
+    const pool = Array.from({ length: 60 }, (_, i) => i + 1);
+    selectedDraw = [];
+    for (let i = 0; i < 6; i++) {
+      const idx = Math.floor(Math.random() * pool.length);
+      selectedDraw.push(pool.splice(idx, 1)[0]);
+    }
+    selectedDraw.sort((a, b) => a - b);
+    document.getElementById('virada-select').value = '';
+    renderCheckerGrid();
+    evaluateDraw();
+    renderGames();
+  }
+
+  function populateViradaSelect() {
+    const sel = document.getElementById('virada-select');
+    VIRADA_HISTORY.forEach(ed => {
+      const opt = document.createElement('option');
+      opt.value = ed.year;
+      opt.textContent = `Mega da Virada ${ed.year}: ${ed.nums.map(pad).join(' - ')} (${ed.prize})`;
+      sel.appendChild(opt);
+    });
+    sel.onchange = () => {
+      const yr = Number(sel.value);
+      const found = VIRADA_HISTORY.find(e => e.year === yr);
+      if (found) {
+        selectedDraw = [...found.nums];
+        renderCheckerGrid();
+        evaluateDraw();
+        renderGames();
+      }
+    };
+  }
+
+  function calcDrawStats(draw) {
+    let senas = 0, quinas = 0, quadras = 0;
+    let game6 = 0, game5 = 0, game4 = 0;
+    const inA = draw.filter(n => GROUP_A_VARS.includes(n)).length;
+    const inB = draw.filter(n => GROUP_B_VARS.includes(n)).length;
+
+    ALL_GAMES.forEach(g => {
+      const hits = g.nums.filter(n => draw.includes(n)).length;
+      if (hits === 6) { game6++; senas += 1; quinas += 6; }
+      else if (hits === 5) { game5++; quinas += 2; quadras += 5; }
+      else if (hits === 4) { game4++; quadras += 3; }
+    });
+    return { senas, quinas, quadras, game6, game5, game4, inA, inB };
+  }
+
+  function evaluateDraw() {
+    const box = document.getElementById('checker-summary');
+    if (selectedDraw.length < 6) {
+      box.innerHTML = `<p style="color:var(--muted);">Selecione 6 dezenas no volante ao lado (faltam ${6 - selectedDraw.length}) para conferir todos os 30 jogos.</p>`;
+      return;
+    }
+    const r = calcDrawStats(selectedDraw);
+    box.innerHTML = `
+      <div class="balls" style="margin-bottom:14px;">
+        ${selectedDraw.map(n => {
+          const g = getGroup(n);
+          return `<span class="ball ${g ? g.toLowerCase() : ''}">${pad(n)}</span>`;
+        }).join('')}
+      </div>
+      <p style="font-size:0.9rem; margin-bottom:12px;">
+        Dezenas sorteadas dentro do bolão:
+        <strong style="color:#34d399;">${r.inA} no Grupo A</strong> e
+        <strong style="color:var(--gold-bright);">${r.inB} no Grupo B</strong>
+        (total ${r.inA + r.inB} de 6).
+      </p>
+      <div class="kpi-grid" style="grid-template-columns:repeat(3,1fr); gap:10px;">
+        <div class="kpi" style="padding:12px; background:var(--bg-card-2);">
+          <div class="kpi-label">Senas</div>
+          <div class="kpi-value" style="color:${r.senas ? '#22c55e' : '#fff'};">${r.senas}</div>
+          <div class="kpi-note">${r.game6} bilhete(s)</div>
+        </div>
+        <div class="kpi" style="padding:12px; background:var(--bg-card-2);">
+          <div class="kpi-label">Quinas</div>
+          <div class="kpi-value" style="color:${r.quinas ? 'var(--gold-bright)' : '#fff'};">${r.quinas}</div>
+          <div class="kpi-note gold">${r.game5} bilhete(s)</div>
+        </div>
+        <div class="kpi" style="padding:12px; background:var(--bg-card-2);">
+          <div class="kpi-label">Quadras</div>
+          <div class="kpi-value" style="color:${r.quadras ? '#34d399' : '#fff'};">${r.quadras}</div>
+          <div class="kpi-note">${r.game4} bilhete(s)</div>
+        </div>
+      </div>
+    `;
+  }
+
+  function runBacktest() {
+    let totS = 0, totQ = 0, totQd = 0;
+    const rows = VIRADA_HISTORY.map(ed => {
+      const r = calcDrawStats(ed.nums);
+      totS += r.senas; totQ += r.quinas; totQd += r.quadras;
+      const prem = [];
+      if (r.senas) prem.push(`<strong style="color:#22c55e">${r.senas} Sena</strong>`);
+      if (r.quinas) prem.push(`<strong style="color:var(--gold-bright)">${r.quinas} Quina(s)</strong>`);
+      if (r.quadras) prem.push(`<span style="color:#34d399">${r.quadras} Quadra(s)</span>`);
+      return `
+        <tr>
+          <td><strong>${ed.year}</strong></td>
+          <td>${ed.nums.map(pad).join(' ')}</td>
+          <td>A:${r.inA} | B:${r.inB}</td>
+          <td>${prem.length ? prem.join(', ') : '<span style="color:var(--muted)">—</span>'}</td>
+        </tr>
+      `;
+    }).join('');
+
+    document.getElementById('backtest-result').innerHTML = `
+      <p style="font-size:0.86rem; margin:10px 0;">
+        <strong>Total acumulado (2009–2025):</strong>
+        ${totS} Sena(s) • ${totQ} Quina(s) • ${totQd} Quadra(s)
+      </p>
+      <table>
+        <thead><tr><th>Ano</th><th>Dezenas</th><th>Cobertura</th><th>Prêmios (Equiv. Caixa)</th></tr></thead>
+        <tbody>${rows}</tbody>
+      </table>
+    `;
+  }
+
+  // ====== INIT ======
+  renderVolanteMap();
+  renderGroupComparison();
+  renderStatsChart('allTime');
+  renderGames();
+  renderCheckerGrid();
+  populateViradaSelect();
+</script>
+</body>
+</html>
