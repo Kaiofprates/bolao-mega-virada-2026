@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bolão Mega da Virada 2026 — Fechamento Estratégico (30 Jogos)</title>
+  <title>Bolão Mega da Virada 2026 — Fechamento Estratégico (654 Jogos)</title>
   <style>
     :root {
       --bg-dark: #031913;
@@ -570,7 +570,7 @@
     <nav>
       <a href="#visao">Mapa do Volante</a>
       <a href="#estatisticas">Estatísticas</a>
-      <a href="#jogos">Os 30 Jogos</a>
+      <a href="#jogos">Os 654 Jogos</a>
       <a href="#conferidor">Conferidor &amp; Backtest</a>
     </nav>
   </div>
@@ -582,9 +582,7 @@
     <div class="pill">Concurso Especial • Prêmio Estimado +R$ 1 Bilhão</div>
     <h1>Bolão Estratégico <span>Mega da Virada 2026</span></h1>
     <p class="hero-sub">
-      Dois fechamentos matemáticos disjuntos de <strong>15 dezenas em 15 jogos de 7 números</strong> cada,
-      com garantia de <strong>Quadra</strong> condicionada ao acerto das 6 dezenas dentro de um dos conjuntos.
-    </p>
+      Fechamento matemático de <strong>30 dezenas em 654 jogos de 6 números</strong>, com garantia de <strong>Quadra</strong> condicionada ao acerto das 6 dezenas sorteadas dentro das 30 escolhidas.</p>
 
     <div class="countdown-box" aria-label="Contagem regressiva para o sorteio">
       <div class="cd-item"><div class="cd-val" id="cd-days">--</div><div class="cd-lbl">Dias</div></div>
@@ -600,22 +598,22 @@
       <div class="kpi">
         <div class="kpi-label">Dezenas Cobertas</div>
         <div class="kpi-value">30 / 60</div>
-        <div class="kpi-note">50% exato do volante (0 repetições entre grupos)</div>
+        <div class="kpi-note">50% do volante (01 a 60)</div>
       </div>
       <div class="kpi">
         <div class="kpi-label">Total de Volantes</div>
-        <div class="kpi-value">30 Jogos</div>
-        <div class="kpi-note gold">7 dezenas cada • Equivale a 210 jogos simples</div>
+        <div class="kpi-value">654 Jogos</div>
+        <div class="kpi-note gold">6 dezenas cada • Todos jogos simples</div>
       </div>
       <div class="kpi">
         <div class="kpi-label">Garantia do Fechamento</div>
         <div class="kpi-value">Quadra (4+)</div>
-        <div class="kpi-note">Se as 6 sorteadas caírem em um dos grupos de 15</div>
+        <div class="kpi-note">Se as 6 sorteadas estiverem entre as 30 dezenas (verificado em todas as 593.775 combinações)</div>
       </div>
       <div class="kpi">
         <div class="kpi-label">Investimento Total</div>
-        <div class="kpi-value">R$ 1.260,00</div>
-        <div class="kpi-note gold">R$ 42,00 por jogo de 7 dezenas (R$ 630/grupo)</div>
+        <div class="kpi-value">R$ 3.924,00</div>
+        <div class="kpi-note gold">R$ 6,00 por jogo simples de 6 dezenas</div>
       </div>
     </div>
   </section>
@@ -632,8 +630,7 @@
     <div class="card">
       <div class="volante-grid" id="volante-map"></div>
       <div class="legend">
-        <span><i class="dot" style="background:#10b981;"></i><strong>Grupo A (15 dezenas):</strong> 07, 08, 11, 12, 13, 15, 17, 22, 26, 27, 30, 37, 38, 47, 60</span>
-        <span><i class="dot" style="background:#f5b942;"></i><strong>Grupo B (15 dezenas):</strong> 01, 05, 10, 19, 24, 33, 39, 42, 43, 44, 51, 53, 55, 56, 58</span>
+        <span><i class="dot" style="background:#10b981;"></i><strong>Dezenas do bolão (30):</strong> 01, 05, 07, 08, 10, 11, 12, 13, 15, 17, 19, 22, 24, 26, 27, 30, 33, 37, 38, 39, 42, 43, 44, 47, 51, 53, 55, 56, 58, 60</span>
         <span><i class="dot" style="background:rgba(255,255,255,0.12);"></i>Fora do bolão (30 dezenas)</span>
       </div>
       <div class="inspector-bar" id="inspector-bar">
@@ -653,17 +650,10 @@
 
     <div class="grid-2">
       <div class="card">
-        <h3 style="margin-bottom:12px;">Comparativo: Grupo A vs. Grupo B</h3>
+        <h3 style="margin-bottom:12px;">Perfil das 30 Dezenas do Bolão</h3>
         <div class="table-wrap">
           <table>
-            <thead>
-              <tr>
-                <th>Métrica</th>
-                <th style="color:#34d399;">Grupo A</th>
-                <th style="color:var(--gold-bright);">Grupo B</th>
-                <th>Bolão Total</th>
-              </tr>
-            </thead>
+            <thead><tr><th>Métrica</th><th>Bolão (30 dezenas)</th></tr></thead>
             <tbody id="group-compare-body"></tbody>
           </table>
         </div>
@@ -673,16 +663,16 @@
         <h3 style="margin-bottom:8px;">Curiosidades &amp; Inteligência dos Números</h3>
         <div class="insight-list">
           <div class="insight-item">
-            <strong>Elite da Mega da Virada no Grupo B:</strong> Contém os <strong>3 maiores campeões da história da Virada</strong>: <code>10</code> (5x), <code>33</code> (5x, incluindo a Virada 2025) e <code>05</code> (4x), além de <code>56</code> e <code>58</code> (3x cada).
+            <strong>Garantia verificada:</strong> para qualquer uma das 593.775 combinações de 6 dezenas dentro das 30 escolhidas, ao menos um dos 654 jogos acerta <strong>4 ou mais</strong> (Quadra garantida).
           </div>
           <div class="insight-item">
-            <strong>Pódio Histórico da Mega-Sena (1996–2026):</strong> O Grupo B reúne exatamente o <strong>Top 3 de todos os tempos</strong>: <code>10</code> (364x), <code>53</code> (350x) e <code>05</code> (337x).
+            <strong>Elite da Mega da Virada:</strong> <code>10</code> (5x), <code>33</code> (5x, incluindo 2025) e <code>05</code> (4x) estão no bolão.
           </div>
           <div class="insight-item">
-            <strong>Motores de 2026 no Grupo A:</strong> O Grupo A traz dezenas muito aquecidas em 2026, lideradas por <code>27</code> (21x no ano), <code>17</code> (18x) e <code>30</code> (17x), além da contrária <code>26</code> (a menos sorteada da história entre as 30 escolhidas, com 250x).
+            <strong>Pódio histórico da Mega-Sena (1996–2026):</strong> <code>10</code> (364x), <code>53</code> (350x) e <code>05</code> (337x) estão no bolão.
           </div>
           <div class="insight-item">
-            <strong>Todas as 5 Dezenas Gêmeas Presentes:</strong> O bolão fecha todas as dezenas de dígitos duplos do volante: <code>11</code> e <code>22</code> (Grupo A) + <code>33</code>, <code>44</code> e <code>55</code> (Grupo B).
+            <strong>Todas as 5 dezenas gêmeas:</strong> <code>11</code>, <code>22</code>, <code>33</code>, <code>44</code> e <code>55</code> estão presentes.
           </div>
         </div>
       </div>
@@ -692,7 +682,7 @@
       <div class="sec-head" style="margin-bottom:10px;">
         <div>
           <h3>Ranking das 30 Dezenas do Bolão</h3>
-          <p class="sec-desc">Ordene para comparar frequência histórica, desempenho na Mega da Virada, ritmo em 2026 ou peso dentro dos 30 jogos.</p>
+          <p class="sec-desc">Ordene para comparar frequência histórica, desempenho na Mega da Virada, ritmo em 2026 ou peso dentro dos jogos.</p>
         </div>
         <div class="btn-row">
           <button class="active" data-sort="allTime">Histórico Geral</button>
@@ -712,15 +702,12 @@
   <section id="jogos">
     <div class="sec-head">
       <div>
-        <h2>Os 30 Jogos do Fechamento</h2>
-        <p class="sec-desc">Cada jogo possui 7 dezenas marcadas (custo unitário de R$ 42,00, cobrindo 7 combinações simples de 6 dezenas).</p>
+        <h2>Os 654 Jogos do Fechamento</h2>
+        <p class="sec-desc">Cada jogo possui 6 dezenas (R$ 6,00 por jogo simples).</p>
       </div>
       <div class="btn-row no-print">
-        <button class="active" data-filter="all">Todos (30)</button>
-        <button data-filter="A">Grupo A (15)</button>
-        <button data-filter="B">Grupo B (15)</button>
-        <button onclick="copyGames('A')">Copiar A</button>
-        <button onclick="copyGames('B')">Copiar B</button>
+        <button class="active" data-filter="all">Todos (654)</button>
+        <button data-filter="win">Premiados</button>
         <button class="primary" onclick="copyGames('ALL')">Copiar Todos</button>
         <button onclick="window.print()">Imprimir</button>
       </div>
@@ -734,7 +721,7 @@
     <div class="sec-head">
       <div>
         <h2>Conferidor em Tempo Real &amp; Backtest da Virada</h2>
-        <p class="sec-desc">Clique em <strong>6 dezenas</strong> para simular um sorteio (ou carregue qualquer Mega da Virada oficial de 2009 a 2025). O sistema aplica a tabela oficial da Caixa para jogos de 7 dezenas (4 acertos = 3 Quadras; 5 acertos = 2 Quinas + 5 Quadras; 6 acertos = 1 Sena + 6 Quinas).</p>
+        <p class="sec-desc">Clique em <strong>6 dezenas</strong> para simular um sorteio (ou carregue qualquer Mega da Virada oficial de 2009 a 2025). Cada jogo é de 6 dezenas: 4 acertos = Quadra; 5 = Quina; 6 = Sena.</p>
       </div>
     </div>
 
@@ -760,7 +747,7 @@
       </div>
 
       <div class="card">
-        <h3>Resultado da Conferência nos 30 Jogos</h3>
+        <h3>Resultado da Conferência nos 654 Jogos</h3>
         <div id="checker-summary" style="margin-top:14px; color:var(--muted);">
           Selecione 6 dezenas ao lado ou escolha um concurso anterior da Mega da Virada para conferir instantaneamente.
         </div>
@@ -782,7 +769,7 @@
 
 <footer>
   <div class="container">
-    <p><strong>Bolão Mega da Virada 2026</strong> • Fechamentos 15-7-4-6 (Grupo A + Grupo B)</p>
+    <p><strong>Bolão Mega da Virada 2026</strong> • Fechamento 30 dezenas • 654 jogos de 6 • garantia 4 / condição 6</p>
     <p style="margin-top:6px;">
       Estatísticas atualizadas até o concurso 3089 da Mega-Sena (22/11/2026) e edições 2009–2025 da Mega da Virada.
       Jogue com responsabilidade. Loteria é entretenimento e depende de sorte.
@@ -794,49 +781,666 @@
 
 <script>
   // ====== DADOS DO BOLÃO ======
-  const GROUP_A_VARS = [7, 8, 11, 12, 13, 15, 17, 22, 26, 27, 30, 37, 38, 47, 60];
-  const GROUP_B_VARS = [1, 5, 10, 19, 24, 33, 39, 42, 43, 44, 51, 53, 55, 56, 58];
+  const VARS = [1, 5, 7, 8, 10, 11, 12, 13, 15, 17, 19, 22, 24, 26, 27, 30, 33, 37, 38, 39, 42, 43, 44, 47, 51, 53, 55, 56, 58, 60];
 
-  const GAMES_A = [
-    [7, 12, 15, 22, 27, 37, 60],
-    [8, 12, 13, 22, 26, 30, 47],
-    [7, 8, 26, 30, 37, 47, 60],
-    [7, 8, 11, 13, 27, 47, 60],
-    [7, 15, 17, 26, 38, 47, 60],
-    [11, 15, 22, 26, 30, 47, 60],
-    [17, 22, 27, 30, 38, 47, 60],
-    [8, 11, 13, 22, 26, 27, 38],
-    [7, 11, 12, 13, 22, 26, 37],
-    [13, 15, 17, 27, 30, 37, 47],
-    [7, 11, 17, 27, 30, 37, 38],
-    [7, 8, 11, 12, 37, 38, 47],
-    [7, 12, 13, 15, 30, 38, 60],
-    [8, 13, 15, 17, 37, 38, 60],
-    [7, 8, 12, 17, 22, 26, 27]
+  const GAMES = [
+    [7, 19, 24, 43, 44, 47],
+    [15, 22, 26, 37, 42, 47],
+    [5, 24, 38, 42, 53, 58],
+    [1, 12, 33, 37, 38, 60],
+    [1, 5, 7, 13, 39, 56],
+    [8, 10, 12, 13, 19, 30],
+    [10, 17, 26, 27, 33, 42],
+    [15, 24, 30, 33, 44, 56],
+    [17, 19, 22, 27, 53, 55],
+    [8, 15, 17, 43, 51, 53],
+    [11, 24, 26, 44, 51, 55],
+    [11, 12, 30, 47, 55, 60],
+    [5, 19, 37, 38, 43, 55],
+    [8, 11, 19, 47, 53, 58],
+    [11, 33, 39, 42, 43, 53],
+    [5, 7, 12, 33, 38, 51],
+    [7, 10, 17, 24, 51, 60],
+    [22, 27, 33, 44, 53, 60],
+    [5, 10, 27, 30, 37, 39],
+    [12, 17, 22, 24, 37, 39],
+    [1, 11, 38, 43, 58, 60],
+    [8, 12, 39, 43, 56, 58],
+    [1, 26, 30, 44, 51, 53],
+    [1, 13, 24, 39, 47, 58],
+    [7, 19, 33, 37, 42, 56],
+    [5, 8, 15, 27, 47, 55],
+    [1, 5, 10, 37, 47, 53],
+    [5, 13, 15, 30, 43, 60],
+    [5, 22, 24, 30, 47, 51],
+    [13, 17, 19, 33, 43, 51],
+    [8, 11, 38, 42, 44, 56],
+    [7, 13, 27, 37, 42, 55],
+    [12, 22, 26, 33, 44, 58],
+    [1, 7, 15, 19, 22, 38],
+    [1, 17, 30, 33, 55, 56],
+    [11, 17, 27, 37, 47, 51],
+    [7, 8, 15, 26, 43, 55],
+    [10, 11, 15, 19, 51, 56],
+    [13, 22, 39, 42, 51, 53],
+    [1, 10, 26, 39, 55, 60],
+    [1, 5, 15, 17, 24, 26],
+    [5, 44, 51, 55, 58, 60],
+    [12, 17, 39, 47, 53, 56],
+    [8, 15, 33, 42, 51, 58],
+    [7, 17, 22, 26, 51, 56],
+    [15, 24, 27, 30, 53, 56],
+    [1, 10, 13, 15, 17, 38],
+    [11, 19, 24, 27, 39, 60],
+    [26, 27, 38, 39, 43, 51],
+    [7, 17, 22, 30, 42, 60],
+    [8, 10, 33, 38, 39, 44],
+    [7, 10, 24, 30, 38, 43],
+    [8, 12, 13, 33, 53, 60],
+    [1, 22, 24, 42, 55, 58],
+    [15, 26, 37, 56, 58, 60],
+    [10, 12, 26, 38, 47, 55],
+    [7, 13, 17, 37, 43, 58],
+    [5, 7, 11, 12, 13, 53],
+    [1, 22, 26, 42, 43, 56],
+    [10, 17, 39, 44, 56, 58],
+    [7, 12, 15, 17, 42, 44],
+    [15, 24, 37, 38, 44, 53],
+    [11, 13, 22, 39, 44, 47],
+    [8, 10, 11, 37, 44, 60],
+    [1, 5, 11, 27, 30, 42],
+    [33, 38, 43, 47, 56, 60],
+    [5, 19, 26, 39, 55, 58],
+    [7, 10, 15, 30, 39, 55],
+    [22, 38, 53, 55, 56, 60],
+    [11, 15, 22, 30, 37, 58],
+    [19, 30, 38, 42, 47, 55],
+    [11, 13, 15, 26, 33, 37],
+    [1, 8, 22, 33, 51, 55],
+    [1, 7, 10, 27, 33, 43],
+    [1, 8, 13, 27, 37, 44],
+    [5, 10, 19, 22, 24, 56],
+    [11, 26, 27, 30, 43, 58],
+    [7, 8, 12, 19, 26, 51],
+    [5, 8, 17, 30, 38, 53],
+    [7, 30, 33, 37, 39, 53],
+    [30, 37, 42, 43, 51, 55],
+    [10, 13, 27, 42, 47, 51],
+    [5, 12, 24, 55, 56, 60],
+    [8, 17, 22, 30, 43, 47],
+    [1, 8, 19, 27, 39, 42],
+    [5, 13, 19, 33, 38, 58],
+    [10, 15, 22, 38, 43, 53],
+    [19, 24, 26, 33, 53, 55],
+    [7, 8, 24, 26, 47, 58],
+    [5, 22, 26, 27, 37, 38],
+    [8, 11, 17, 43, 55, 60],
+    [5, 7, 10, 26, 42, 53],
+    [13, 17, 26, 38, 44, 60],
+    [5, 12, 19, 22, 43, 44],
+    [8, 13, 30, 47, 51, 56],
+    [7, 27, 39, 53, 58, 60],
+    [8, 24, 37, 39, 55, 56],
+    [11, 12, 24, 33, 42, 47],
+    [1, 17, 19, 27, 51, 58],
+    [12, 17, 24, 30, 38, 58],
+    [12, 13, 19, 30, 37, 51],
+    [15, 17, 27, 33, 39, 47],
+    [10, 15, 19, 43, 44, 58],
+    [5, 10, 11, 33, 55, 56],
+    [5, 8, 17, 24, 27, 44],
+    [1, 24, 38, 51, 53, 56],
+    [1, 10, 12, 15, 55, 58],
+    [5, 12, 13, 26, 39, 42],
+    [7, 19, 27, 43, 56, 60],
+    [7, 11, 22, 47, 56, 58],
+    [37, 44, 51, 53, 56, 58],
+    [1, 12, 24, 43, 44, 55],
+    [17, 19, 42, 47, 58, 60],
+    [8, 12, 27, 30, 33, 56],
+    [5, 7, 8, 22, 37, 39],
+    [12, 15, 24, 26, 51, 60],
+    [8, 11, 12, 22, 26, 38],
+    [12, 13, 22, 24, 33, 43],
+    [1, 7, 17, 19, 44, 55],
+    [1, 12, 37, 43, 47, 53],
+    [13, 30, 43, 44, 53, 55],
+    [1, 15, 30, 38, 39, 51],
+    [1, 5, 19, 33, 42, 60],
+    [12, 13, 15, 27, 38, 56],
+    [1, 19, 44, 47, 56, 60],
+    [10, 11, 22, 38, 39, 42],
+    [10, 13, 27, 55, 56, 58],
+    [8, 11, 13, 15, 24, 58],
+    [1, 11, 13, 26, 51, 53],
+    [10, 15, 24, 27, 37, 60],
+    [10, 12, 22, 44, 51, 60],
+    [30, 39, 43, 44, 51, 60],
+    [1, 11, 17, 22, 37, 56],
+    [1, 13, 30, 42, 58, 60],
+    [7, 8, 27, 30, 38, 47],
+    [8, 24, 26, 30, 33, 39],
+    [10, 11, 12, 17, 19, 26],
+    [7, 10, 13, 26, 47, 60],
+    [5, 11, 15, 27, 39, 44],
+    [10, 38, 44, 47, 51, 58],
+    [8, 10, 26, 37, 43, 51],
+    [12, 27, 37, 42, 44, 53],
+    [11, 13, 27, 38, 55, 60],
+    [5, 8, 13, 24, 42, 60],
+    [7, 13, 33, 44, 53, 55],
+    [8, 15, 19, 38, 53, 60],
+    [19, 26, 30, 42, 44, 56],
+    [1, 7, 15, 37, 51, 60],
+    [5, 17, 26, 39, 47, 56],
+    [10, 11, 13, 19, 30, 53],
+    [7, 11, 15, 42, 43, 60],
+    [5, 17, 33, 39, 43, 58],
+    [1, 19, 27, 33, 37, 58],
+    [7, 11, 39, 51, 55, 56],
+    [15, 17, 38, 39, 42, 43],
+    [7, 19, 24, 39, 42, 44],
+    [10, 17, 22, 37, 43, 55],
+    [12, 15, 19, 39, 47, 51],
+    [5, 12, 26, 30, 56, 58],
+    [1, 10, 22, 27, 30, 47],
+    [7, 11, 22, 33, 38, 44],
+    [5, 26, 37, 43, 44, 47],
+    [13, 19, 22, 26, 30, 38],
+    [8, 12, 22, 24, 27, 58],
+    [19, 24, 30, 37, 43, 60],
+    [10, 22, 33, 47, 53, 58],
+    [8, 10, 42, 47, 53, 56],
+    [1, 8, 12, 17, 42, 43],
+    [5, 11, 15, 17, 22, 60],
+    [7, 17, 24, 37, 38, 56],
+    [12, 17, 27, 39, 44, 55],
+    [27, 30, 33, 51, 55, 60],
+    [1, 15, 26, 27, 53, 56],
+    [7, 8, 11, 17, 19, 33],
+    [1, 5, 7, 8, 53, 58],
+    [13, 17, 26, 33, 37, 47],
+    [13, 17, 24, 42, 53, 56],
+    [1, 8, 11, 19, 24, 43],
+    [8, 22, 39, 51, 58, 60],
+    [10, 13, 19, 37, 39, 55],
+    [1, 38, 42, 44, 47, 53],
+    [5, 17, 37, 38, 42, 51],
+    [1, 12, 13, 19, 22, 53],
+    [5, 22, 27, 42, 51, 56],
+    [11, 15, 22, 24, 47, 55],
+    [8, 13, 22, 38, 42, 43],
+    [15, 17, 37, 53, 55, 58],
+    [7, 12, 37, 38, 44, 58],
+    [5, 10, 11, 13, 27, 43],
+    [5, 37, 39, 42, 47, 60],
+    [11, 12, 30, 37, 38, 39],
+    [24, 27, 33, 37, 51, 53],
+    [12, 15, 30, 33, 44, 47],
+    [1, 7, 33, 39, 47, 55],
+    [22, 26, 30, 39, 53, 55],
+    [7, 8, 22, 27, 30, 44],
+    [10, 11, 24, 27, 38, 53],
+    [7, 10, 11, 27, 42, 58],
+    [11, 17, 24, 30, 51, 58],
+    [1, 7, 12, 24, 26, 27],
+    [10, 12, 15, 42, 51, 55],
+    [5, 8, 15, 22, 39, 56],
+    [8, 26, 27, 42, 53, 60],
+    [10, 17, 30, 33, 42, 60],
+    [13, 24, 43, 47, 55, 56],
+    [5, 19, 47, 51, 53, 56],
+    [5, 13, 33, 37, 44, 56],
+    [1, 5, 8, 10, 30, 51],
+    [1, 12, 17, 39, 53, 60],
+    [7, 8, 12, 22, 37, 55],
+    [5, 7, 15, 22, 33, 60],
+    [10, 11, 12, 43, 51, 56],
+    [5, 11, 17, 19, 30, 44],
+    [8, 13, 15, 19, 47, 55],
+    [5, 7, 22, 43, 47, 51],
+    [22, 27, 43, 47, 58, 60],
+    [12, 15, 27, 43, 53, 58],
+    [5, 15, 38, 42, 44, 55],
+    [10, 13, 24, 44, 47, 58],
+    [12, 19, 24, 26, 38, 42],
+    [7, 26, 30, 47, 53, 60],
+    [13, 15, 19, 26, 44, 51],
+    [1, 7, 11, 15, 42, 47],
+    [13, 22, 26, 37, 53, 58],
+    [8, 33, 42, 43, 44, 55],
+    [13, 15, 24, 33, 39, 42],
+    [1, 7, 10, 11, 24, 33],
+    [22, 24, 26, 39, 44, 60],
+    [7, 43, 51, 53, 55, 58],
+    [11, 12, 33, 42, 56, 58],
+    [5, 24, 27, 38, 51, 55],
+    [15, 19, 22, 27, 33, 56],
+    [5, 11, 26, 30, 33, 51],
+    [19, 22, 37, 38, 51, 60],
+    [1, 11, 37, 39, 43, 44],
+    [13, 15, 39, 43, 56, 60],
+    [10, 12, 19, 42, 58, 60],
+    [8, 26, 30, 38, 56, 58],
+    [5, 10, 13, 17, 42, 55],
+    [1, 8, 38, 47, 55, 58],
+    [10, 17, 43, 44, 53, 60],
+    [5, 8, 12, 37, 42, 58],
+    [7, 8, 11, 13, 38, 51],
+    [11, 17, 26, 53, 55, 58],
+    [13, 17, 26, 27, 56, 60],
+    [10, 15, 19, 24, 39, 53],
+    [13, 15, 17, 22, 38, 58],
+    [5, 10, 12, 15, 24, 37],
+    [5, 11, 24, 38, 43, 47],
+    [24, 26, 33, 39, 51, 56],
+    [1, 17, 22, 33, 44, 58],
+    [5, 7, 12, 17, 38, 47],
+    [10, 19, 27, 37, 44, 47],
+    [7, 10, 13, 43, 44, 56],
+    [7, 13, 22, 24, 27, 53],
+    [11, 19, 22, 26, 42, 55],
+    [30, 37, 38, 39, 47, 56],
+    [7, 13, 17, 30, 38, 39],
+    [1, 7, 24, 26, 30, 37],
+    [1, 12, 26, 27, 47, 55],
+    [8, 15, 17, 27, 37, 56],
+    [17, 26, 30, 37, 44, 55],
+    [15, 26, 33, 38, 43, 58],
+    [7, 12, 30, 51, 53, 58],
+    [8, 11, 39, 42, 53, 55],
+    [5, 12, 13, 22, 51, 55],
+    [7, 24, 33, 47, 58, 60],
+    [1, 12, 22, 27, 39, 51],
+    [1, 8, 13, 33, 56, 60],
+    [1, 15, 19, 26, 30, 47],
+    [1, 10, 24, 26, 44, 56],
+    [7, 12, 19, 27, 30, 43],
+    [7, 10, 17, 19, 38, 53],
+    [5, 7, 11, 26, 38, 60],
+    [5, 8, 19, 39, 44, 51],
+    [33, 38, 39, 51, 55, 58],
+    [17, 47, 51, 53, 55, 60],
+    [1, 11, 12, 30, 44, 56],
+    [12, 19, 22, 33, 39, 43],
+    [5, 7, 15, 42, 56, 58],
+    [5, 10, 39, 43, 47, 58],
+    [8, 24, 33, 37, 47, 53],
+    [1, 5, 13, 22, 24, 37],
+    [5, 24, 33, 39, 43, 53],
+    [8, 11, 26, 44, 47, 60],
+    [5, 17, 27, 43, 53, 56],
+    [8, 11, 15, 17, 26, 39],
+    [11, 24, 37, 44, 53, 60],
+    [1, 10, 17, 42, 44, 51],
+    [12, 17, 33, 44, 51, 53],
+    [12, 27, 38, 42, 56, 60],
+    [11, 22, 30, 37, 56, 60],
+    [15, 24, 27, 42, 44, 51],
+    [30, 42, 43, 47, 56, 58],
+    [1, 10, 15, 37, 42, 56],
+    [11, 12, 15, 19, 33, 53],
+    [8, 19, 38, 44, 55, 56],
+    [5, 7, 19, 30, 33, 58],
+    [5, 8, 10, 19, 22, 26],
+    [15, 22, 30, 38, 42, 53],
+    [8, 15, 24, 27, 30, 55],
+    [8, 10, 22, 24, 43, 60],
+    [15, 37, 43, 51, 55, 56],
+    [8, 10, 11, 17, 39, 47],
+    [5, 8, 13, 27, 33, 47],
+    [10, 12, 26, 39, 43, 53],
+    [7, 10, 15, 22, 33, 51],
+    [11, 37, 39, 42, 51, 58],
+    [13, 19, 42, 43, 47, 51],
+    [1, 5, 12, 43, 51, 60],
+    [11, 19, 27, 38, 56, 58],
+    [17, 19, 33, 38, 39, 60],
+    [13, 24, 26, 27, 42, 43],
+    [7, 11, 13, 19, 39, 58],
+    [13, 27, 39, 42, 44, 58],
+    [19, 24, 37, 43, 55, 58],
+    [8, 10, 15, 33, 37, 58],
+    [1, 22, 24, 30, 38, 44],
+    [19, 26, 27, 37, 39, 53],
+    [1, 7, 30, 43, 53, 55],
+    [5, 13, 15, 17, 51, 53],
+    [1, 8, 15, 39, 44, 53],
+    [12, 15, 17, 33, 37, 55],
+    [1, 26, 33, 38, 42, 55],
+    [11, 27, 33, 37, 43, 56],
+    [7, 12, 13, 47, 56, 60],
+    [7, 8, 12, 13, 24, 39],
+    [7, 10, 12, 22, 42, 56],
+    [7, 8, 15, 44, 53, 56],
+    [5, 10, 51, 53, 58, 60],
+    [13, 17, 27, 30, 37, 58],
+    [1, 5, 27, 38, 43, 55],
+    [7, 8, 24, 42, 55, 60],
+    [11, 22, 33, 44, 47, 55],
+    [5, 8, 12, 19, 27, 60],
+    [1, 13, 30, 33, 38, 39],
+    [1, 8, 19, 30, 37, 53],
+    [8, 17, 19, 24, 42, 51],
+    [19, 22, 30, 51, 56, 58],
+    [5, 27, 38, 44, 56, 60],
+    [7, 11, 12, 17, 26, 43],
+    [10, 13, 26, 27, 33, 44],
+    [11, 13, 24, 30, 55, 56],
+    [7, 26, 37, 38, 39, 47],
+    [10, 13, 22, 33, 55, 60],
+    [5, 11, 22, 30, 33, 42],
+    [1, 17, 26, 27, 38, 60],
+    [1, 27, 44, 47, 51, 56],
+    [1, 10, 11, 22, 26, 58],
+    [19, 24, 27, 33, 38, 47],
+    [5, 8, 11, 26, 37, 56],
+    [1, 11, 13, 15, 43, 44],
+    [7, 15, 26, 27, 33, 44],
+    [17, 22, 38, 43, 44, 58],
+    [1, 5, 12, 19, 39, 56],
+    [5, 13, 19, 24, 44, 60],
+    [5, 7, 22, 44, 53, 55],
+    [13, 38, 39, 44, 47, 53],
+    [8, 10, 15, 38, 47, 60],
+    [5, 7, 15, 17, 19, 24],
+    [10, 12, 38, 53, 55, 56],
+    [10, 12, 24, 30, 44, 58],
+    [10, 30, 33, 37, 38, 43],
+    [26, 33, 42, 44, 51, 58],
+    [11, 42, 47, 51, 53, 60],
+    [10, 13, 33, 38, 51, 56],
+    [8, 12, 13, 15, 17, 30],
+    [5, 8, 26, 38, 43, 53],
+    [8, 19, 30, 44, 58, 60],
+    [12, 26, 37, 44, 55, 60],
+    [1, 24, 30, 39, 42, 43],
+    [11, 12, 13, 47, 51, 58],
+    [12, 24, 37, 44, 47, 51],
+    [1, 10, 17, 26, 43, 47],
+    [7, 12, 30, 42, 44, 51],
+    [8, 17, 27, 39, 43, 51],
+    [1, 15, 24, 56, 58, 60],
+    [1, 5, 30, 39, 53, 55],
+    [8, 10, 26, 27, 51, 58],
+    [19, 26, 43, 47, 53, 56],
+    [7, 11, 19, 27, 43, 47],
+    [10, 13, 15, 22, 42, 44],
+    [17, 22, 24, 37, 42, 47],
+    [5, 10, 12, 38, 39, 60],
+    [15, 17, 19, 43, 47, 56],
+    [11, 15, 19, 27, 30, 51],
+    [1, 11, 17, 22, 39, 53],
+    [7, 13, 37, 44, 47, 55],
+    [11, 15, 30, 33, 38, 58],
+    [37, 42, 43, 53, 55, 60],
+    [1, 5, 12, 17, 22, 47],
+    [15, 22, 44, 47, 55, 58],
+    [10, 17, 27, 30, 55, 58],
+    [1, 8, 13, 26, 37, 43],
+    [15, 27, 39, 42, 47, 55],
+    [10, 17, 19, 24, 26, 30],
+    [11, 13, 17, 24, 39, 55],
+    [1, 8, 11, 12, 27, 33],
+    [13, 15, 19, 53, 55, 60],
+    [15, 24, 26, 30, 47, 53],
+    [1, 5, 7, 38, 44, 58],
+    [7, 11, 22, 24, 43, 51],
+    [8, 17, 24, 26, 33, 56],
+    [8, 12, 27, 38, 44, 51],
+    [26, 38, 39, 53, 56, 58],
+    [17, 27, 30, 44, 47, 53],
+    [8, 11, 15, 19, 37, 43],
+    [11, 12, 13, 17, 37, 42],
+    [8, 11, 22, 27, 37, 53],
+    [7, 10, 30, 37, 56, 58],
+    [8, 19, 30, 39, 42, 47],
+    [8, 13, 17, 22, 26, 55],
+    [10, 24, 37, 47, 51, 55],
+    [5, 7, 8, 30, 43, 55],
+    [22, 27, 39, 43, 55, 56],
+    [5, 13, 26, 30, 55, 58],
+    [1, 7, 8, 10, 12, 42],
+    [1, 5, 15, 37, 38, 58],
+    [10, 11, 19, 37, 56, 60],
+    [17, 22, 37, 44, 51, 56],
+    [12, 30, 38, 43, 51, 53],
+    [1, 24, 33, 47, 51, 60],
+    [7, 10, 12, 27, 47, 55],
+    [5, 7, 8, 17, 37, 60],
+    [8, 10, 24, 30, 53, 55],
+    [7, 12, 22, 39, 58, 60],
+    [5, 10, 12, 33, 53, 60],
+    [7, 10, 13, 27, 39, 51],
+    [7, 17, 22, 33, 38, 42],
+    [12, 33, 42, 43, 47, 55],
+    [1, 15, 33, 42, 43, 53],
+    [7, 13, 15, 26, 38, 56],
+    [1, 19, 26, 42, 51, 55],
+    [7, 12, 15, 27, 38, 55],
+    [5, 8, 11, 17, 33, 58],
+    [5, 10, 30, 42, 44, 47],
+    [1, 10, 12, 33, 37, 39],
+    [13, 24, 27, 37, 39, 60],
+    [8, 12, 13, 17, 56, 58],
+    [1, 7, 11, 33, 44, 60],
+    [12, 15, 26, 30, 42, 51],
+    [7, 24, 30, 38, 55, 60],
+    [8, 13, 22, 38, 47, 56],
+    [8, 12, 15, 22, 26, 30],
+    [10, 15, 30, 37, 39, 44],
+    [11, 19, 33, 47, 53, 56],
+    [10, 19, 24, 26, 42, 43],
+    [26, 27, 33, 53, 55, 58],
+    [11, 27, 39, 42, 56, 60],
+    [10, 15, 24, 33, 43, 51],
+    [37, 38, 42, 47, 51, 58],
+    [12, 22, 37, 47, 53, 56],
+    [8, 19, 43, 44, 53, 58],
+    [7, 11, 19, 22, 37, 44],
+    [7, 12, 24, 27, 37, 56],
+    [12, 15, 17, 27, 43, 60],
+    [5, 24, 27, 33, 51, 58],
+    [1, 15, 22, 27, 51, 60],
+    [5, 19, 33, 37, 47, 55],
+    [26, 33, 37, 39, 44, 60],
+    [7, 13, 15, 47, 51, 58],
+    [5, 11, 37, 39, 55, 58],
+    [7, 11, 37, 38, 51, 53],
+    [10, 26, 30, 53, 56, 60],
+    [1, 13, 19, 27, 43, 51],
+    [10, 17, 22, 38, 51, 55],
+    [1, 7, 26, 33, 39, 42],
+    [1, 11, 13, 44, 55, 56],
+    [8, 12, 15, 43, 44, 56],
+    [19, 26, 38, 43, 51, 60],
+    [7, 10, 26, 39, 43, 56],
+    [12, 13, 19, 22, 47, 60],
+    [19, 27, 30, 33, 42, 53],
+    [5, 19, 27, 37, 38, 42],
+    [17, 26, 38, 47, 51, 58],
+    [12, 13, 17, 19, 27, 56],
+    [1, 11, 12, 17, 24, 38],
+    [1, 13, 22, 33, 43, 58],
+    [7, 22, 26, 27, 33, 43],
+    [15, 17, 33, 51, 56, 60],
+    [1, 8, 10, 19, 44, 55],
+    [10, 13, 24, 42, 51, 60],
+    [17, 30, 39, 44, 58, 60],
+    [5, 7, 13, 37, 43, 51],
+    [5, 11, 24, 43, 44, 56],
+    [7, 24, 39, 43, 53, 58],
+    [7, 19, 30, 37, 42, 53],
+    [10, 12, 17, 30, 33, 51],
+    [8, 19, 24, 33, 38, 43],
+    [1, 7, 15, 17, 30, 47],
+    [7, 8, 10, 11, 17, 44],
+    [8, 17, 27, 37, 39, 58],
+    [1, 5, 24, 47, 53, 60],
+    [8, 13, 24, 37, 38, 55],
+    [10, 19, 26, 30, 39, 60],
+    [1, 8, 12, 22, 30, 60],
+    [10, 15, 26, 27, 38, 39],
+    [11, 13, 24, 26, 42, 56],
+    [7, 13, 17, 22, 30, 33],
+    [5, 11, 26, 47, 55, 56],
+    [1, 7, 26, 38, 42, 43],
+    [12, 13, 27, 30, 39, 44],
+    [15, 17, 24, 42, 55, 56],
+    [19, 22, 30, 39, 43, 55],
+    [5, 17, 24, 33, 37, 55],
+    [11, 12, 13, 42, 44, 58],
+    [1, 5, 11, 19, 51, 53],
+    [15, 38, 39, 44, 55, 60],
+    [5, 8, 12, 26, 53, 55],
+    [8, 10, 17, 22, 24, 53],
+    [5, 19, 22, 26, 27, 58],
+    [1, 13, 19, 22, 38, 39],
+    [15, 27, 38, 44, 53, 58],
+    [24, 27, 37, 42, 43, 44],
+    [10, 11, 19, 33, 53, 60],
+    [8, 10, 13, 15, 37, 53],
+    [7, 8, 10, 43, 56, 60],
+    [5, 17, 26, 39, 51, 53],
+    [5, 22, 38, 39, 56, 58],
+    [22, 37, 42, 51, 58, 60],
+    [11, 13, 17, 30, 43, 47],
+    [1, 10, 12, 17, 19, 37],
+    [1, 27, 33, 53, 56, 58],
+    [5, 11, 12, 24, 39, 47],
+    [15, 22, 24, 37, 39, 43],
+    [8, 22, 33, 44, 47, 51],
+    [10, 11, 38, 44, 55, 58],
+    [12, 13, 27, 38, 43, 58],
+    [8, 13, 39, 42, 44, 56],
+    [1, 7, 27, 37, 51, 55],
+    [10, 11, 26, 37, 47, 58],
+    [12, 19, 33, 44, 55, 56],
+    [7, 15, 33, 47, 55, 56],
+    [11, 13, 15, 17, 39, 53],
+    [1, 8, 11, 26, 39, 44],
+    [1, 30, 33, 37, 43, 60],
+    [15, 19, 30, 38, 42, 56],
+    [8, 19, 24, 37, 51, 56],
+    [12, 22, 24, 33, 53, 58],
+    [5, 7, 10, 22, 38, 58],
+    [1, 24, 27, 43, 44, 51],
+    [7, 15, 37, 38, 53, 60],
+    [24, 27, 44, 47, 55, 60],
+    [1, 5, 15, 33, 47, 53],
+    [17, 26, 27, 38, 42, 53],
+    [10, 22, 24, 26, 33, 60],
+    [1, 11, 19, 38, 47, 55],
+    [5, 15, 26, 43, 58, 60],
+    [22, 30, 33, 39, 42, 56],
+    [11, 22, 43, 53, 56, 60],
+    [10, 12, 24, 47, 56, 60],
+    [7, 22, 39, 42, 47, 51],
+    [5, 12, 15, 42, 43, 53],
+    [5, 13, 33, 39, 51, 60],
+    [5, 19, 22, 39, 42, 58],
+    [7, 27, 37, 39, 42, 47],
+    [12, 33, 39, 51, 53, 55],
+    [5, 24, 30, 33, 38, 44],
+    [1, 19, 26, 43, 44, 56],
+    [1, 12, 13, 19, 37, 51],
+    [10, 15, 17, 39, 47, 60],
+    [10, 15, 19, 22, 26, 44],
+    [5, 8, 13, 47, 56, 58],
+    [5, 17, 22, 30, 37, 53],
+    [8, 17, 37, 38, 39, 44],
+    [7, 10, 19, 27, 51, 55],
+    [11, 13, 17, 22, 27, 60],
+    [1, 13, 15, 24, 43, 55],
+    [8, 15, 30, 42, 43, 51],
+    [8, 11, 13, 26, 30, 39],
+    [11, 17, 24, 30, 43, 53],
+    [26, 39, 42, 53, 55, 58],
+    [8, 12, 17, 47, 53, 55],
+    [7, 17, 27, 38, 51, 55],
+    [22, 24, 30, 37, 42, 60],
+    [5, 8, 13, 19, 26, 42],
+    [11, 12, 22, 27, 33, 58],
+    [11, 15, 17, 26, 38, 56],
+    [1, 10, 13, 22, 37, 44],
+    [5, 7, 24, 39, 44, 58],
+    [7, 8, 13, 38, 39, 42],
+    [1, 10, 12, 27, 38, 53],
+    [10, 12, 13, 15, 33, 60],
+    [1, 11, 33, 42, 51, 55],
+    [1, 10, 19, 33, 38, 47],
+    [7, 12, 19, 24, 30, 55],
+    [13, 27, 37, 38, 43, 53],
+    [7, 17, 26, 27, 55, 56],
+    [1, 5, 12, 19, 27, 55],
+    [1, 10, 15, 26, 53, 60],
+    [12, 24, 37, 43, 51, 56],
+    [5, 10, 11, 22, 24, 26],
+    [10, 27, 33, 37, 55, 56],
+    [1, 8, 13, 24, 38, 51],
+    [12, 27, 47, 51, 53, 58],
+    [13, 15, 26, 43, 51, 55],
+    [33, 38, 39, 56, 58, 60],
+    [1, 8, 22, 39, 44, 47],
+    [8, 13, 26, 27, 51, 60],
+    [8, 13, 19, 22, 38, 56],
+    [1, 7, 10, 56, 58, 60],
+    [17, 24, 43, 47, 53, 55],
+    [1, 5, 7, 10, 15, 17],
+    [1, 11, 24, 30, 37, 47],
+    [8, 12, 15, 37, 47, 56],
+    [10, 38, 42, 43, 55, 60],
+    [17, 27, 38, 51, 56, 58],
+    [8, 26, 27, 47, 51, 56],
+    [5, 10, 11, 15, 30, 51],
+    [1, 7, 17, 27, 37, 39],
+    [7, 10, 30, 51, 53, 56],
+    [7, 10, 15, 38, 39, 43],
+    [1, 10, 24, 39, 42, 51],
+    [1, 13, 19, 37, 44, 60],
+    [5, 17, 26, 37, 42, 44],
+    [10, 22, 24, 42, 44, 55],
+    [12, 17, 22, 38, 43, 55],
+    [7, 19, 24, 51, 53, 58],
+    [1, 11, 12, 15, 39, 60],
+    [5, 10, 37, 38, 47, 58],
+    [17, 19, 33, 44, 47, 60],
+    [5, 13, 26, 30, 42, 47],
+    [7, 12, 24, 44, 53, 56],
+    [13, 22, 39, 53, 56, 60],
+    [10, 13, 26, 33, 43, 58],
+    [1, 17, 19, 24, 30, 43],
+    [7, 11, 24, 33, 37, 55],
+    [5, 8, 22, 55, 56, 60],
+    [10, 12, 15, 26, 37, 56],
+    [1, 12, 15, 37, 58, 60],
+    [1, 26, 37, 42, 47, 60],
+    [15, 22, 30, 43, 51, 56],
+    [8, 43, 51, 53, 56, 60],
+    [10, 11, 12, 15, 44, 53],
+    [12, 22, 38, 39, 42, 60],
+    [11, 17, 22, 26, 33, 53],
+    [7, 8, 22, 42, 56, 58],
+    [1, 5, 13, 24, 26, 60],
+    [5, 7, 11, 27, 42, 60],
+    [12, 13, 19, 38, 44, 60],
+    [1, 10, 11, 17, 27, 33],
+    [12, 27, 37, 39, 43, 47],
+    [8, 26, 27, 30, 42, 55],
+    [7, 8, 13, 15, 19, 47],
+    [10, 17, 39, 44, 53, 60],
+    [1, 12, 38, 44, 53, 58],
+    [5, 17, 22, 27, 53, 60],
+    [11, 12, 13, 38, 55, 60],
+    [5, 11, 17, 19, 24, 58],
+    [1, 12, 19, 51, 56, 58],
+    [8, 13, 37, 38, 42, 58],
+    [8, 11, 12, 13, 33, 53],
+    [11, 22, 24, 26, 44, 53],
+    [10, 11, 13, 22, 30, 44]
   ];
 
-  const GAMES_B = [
-    [1, 19, 24, 33, 44, 53, 56],
-    [10, 24, 33, 42, 44, 51, 58],
-    [33, 39, 43, 44, 55, 56, 58],
-    [1, 5, 10, 33, 39, 43, 51],
-    [5, 19, 24, 43, 51, 53, 56],
-    [5, 24, 44, 53, 55, 56, 58],
-    [1, 24, 33, 42, 43, 53, 58],
-    [5, 19, 24, 33, 42, 43, 55],
-    [10, 24, 39, 42, 43, 53, 56],
-    [10, 19, 24, 33, 39, 55, 56],
-    [5, 10, 19, 42, 44, 53, 58],
-    [1, 10, 19, 43, 44, 51, 58],
-    [5, 19, 33, 39, 42, 51, 58],
-    [1, 10, 42, 51, 55, 56, 58],
-    [1, 24, 39, 43, 51, 53, 55]
-  ];
-
-  const ALL_GAMES = [
-    ...GAMES_A.map((nums, idx) => ({ id: `A${String(idx + 1).padStart(2, '0')}`, group: 'A', nums })),
-    ...GAMES_B.map((nums, idx) => ({ id: `B${String(idx + 1).padStart(2, '0')}`, group: 'B', nums }))
-  ];
+  const ALL_GAMES = GAMES.map((nums, idx) => ({ id: String(idx + 1).padStart(3, '0'), nums }));
 
   // ====== DADOS HISTÓRICOS OFICIAIS ======
   const VIRADA_HISTORY = [
@@ -885,7 +1489,7 @@
   ALL_GAMES.forEach(g => g.nums.forEach(n => BOLAO_FREQ[n]++));
 
   const pad = n => String(n).padStart(2, '0');
-  const getGroup = n => GROUP_A_VARS.includes(n) ? 'A' : (GROUP_B_VARS.includes(n) ? 'B' : null);
+  const getGroup = n => VARS.includes(n) ? 'A' : null;
 
   function showToast(msg) {
     const t = document.getElementById('toast');
@@ -918,7 +1522,7 @@
       const grp = getGroup(n);
       const cell = document.createElement('div');
       cell.className = 'v-cell' + (grp === 'A' ? ' grp-a' : grp === 'B' ? ' grp-b' : '');
-      cell.innerHTML = `${pad(n)}<small>${grp ? grp + ' • ' + BOLAO_FREQ[n] + 'x' : '—'}</small>`;
+      cell.innerHTML = `${pad(n)}<small>${grp ? BOLAO_FREQ[n] + 'x' : '—'}</small>`;
       cell.onclick = () => inspectNumber(n);
       wrap.appendChild(cell);
     }
@@ -927,12 +1531,12 @@
   function inspectNumber(n) {
     const grp = getGroup(n);
     const bar = document.getElementById('inspector-bar');
-    const hist = FREQ_ALL_TIME[n] ? `${FREQ_ALL_TIME[n]} vezes` : 'Fora dos 30 números do bolão';
+    const hist = FREQ_ALL_TIME[n] ? `${FREQ_ALL_TIME[n]} vezes` : 'Fora das 30 dezenas do bolão';
     const vir = VIRADA_FREQ[n];
     const y26 = FREQ_2026[n];
     const inGames = ALL_GAMES.filter(g => g.nums.includes(n)).map(g => g.id);
     const statusBadge = grp
-      ? `<span class="badge ${grp.toLowerCase()}">Grupo ${grp}</span>`
+      ? `<span class="badge a">No bolão</span>`
       : `<span class="badge" style="background:rgba(255,255,255,0.08); color:var(--muted);">Não escolhida</span>`;
 
     bar.innerHTML = `
@@ -944,7 +1548,7 @@
         <span><strong>Em 2026:</strong> ${y26}x</span>
       </div>
       <div style="color:var(--muted); font-size:0.84rem;">
-        ${inGames.length ? `Presente em <strong>${inGames.length} jogos</strong> (${inGames.join(', ')})` : 'Dezena reserva fora deste fechamento'}
+        ${inGames.length ? `Presente em <strong>${inGames.length} jogos</strong>` : 'Dezena fora deste fechamento'}
       </div>
     `;
   }
@@ -962,20 +1566,17 @@
       return { histAvg: (histSum / vars.length).toFixed(1), virSum, y26Sum, even, odd, low, high };
     };
 
-    const a = calcStats(GROUP_A_VARS);
-    const b = calcStats(GROUP_B_VARS);
-    const tot = calcStats([...GROUP_A_VARS, ...GROUP_B_VARS]);
-
+    const t = calcStats(VARS);
     const rows = [
-      ['Média de sorteios (1996–2026)', `${a.histAvg}x`, `${b.histAvg}x`, `${tot.histAvg}x`],
-      ['Aparições na Mega da Virada (2009–2025)', `${a.virSum} ocorrências`, `${b.virSum} ocorrências`, `${tot.virSum} ocorrências`],
-      ['Aparições em 2026 (135 concursos)', `${a.y26Sum} ocorrências`, `${b.y26Sum} ocorrências`, `${tot.y26Sum} ocorrências`],
-      ['Pares / Ímpares', `${a.even}P / ${a.odd}I`, `${b.even}P / ${b.odd}I`, `${tot.even}P / ${tot.odd}I`],
-      ['Baixas (01–30) / Altas (31–60)', `${a.low}B / ${a.high}A`, `${b.low}B / ${b.high}A`, `${tot.low}B / ${tot.high}A`]
+      ['Média de sorteios (1996–2026)', `${t.histAvg}x`],
+      ['Aparições na Mega da Virada (2009–2025)', `${t.virSum} ocorrências`],
+      ['Aparições em 2026 (135 concursos)', `${t.y26Sum} ocorrências`],
+      ['Pares / Ímpares', `${t.even}P / ${t.odd}I`],
+      ['Baixas (01–30) / Altas (31–60)', `${t.low}B / ${t.high}A`]
     ];
 
     document.getElementById('group-compare-body').innerHTML = rows
-      .map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td><strong>${r[3]}</strong></td></tr>`)
+      .map(r => `<tr><td>${r[0]}</td><td><strong>${r[1]}</strong></td></tr>`)
       .join('');
   }
 
@@ -983,7 +1584,7 @@
   let currentSort = 'allTime';
   function renderStatsChart(sortBy = 'allTime') {
     currentSort = sortBy;
-    const nums = [...GROUP_A_VARS, ...GROUP_B_VARS].map(n => ({
+    const nums = VARS.map(n => ({
       n,
       grp: getGroup(n),
       allTime: FREQ_ALL_TIME[n],
@@ -1003,9 +1604,9 @@
       return `
         <div class="bar-row">
           <div style="display:flex; align-items:center; gap:4px; font-weight:800;">
-            <span style="color:${item.grp==='A' ? '#34d399' : '#ffd97d'};">${pad(item.n)}</span>
+            <span style="color:#34d399;">${pad(item.n)}</span>
           </div>
-          <div class="bar-track" title="Grupo ${item.grp} | Geral: ${item.allTime}x | Virada: ${item.virada}x | 2026: ${item.y2026}x">
+          <div class="bar-track" title="Geral: ${item.allTime}x | Virada: ${item.virada}x | 2026: ${item.y2026}x">
             <div class="bar-fill ${cls}" style="width:${pct}%"></div>
           </div>
           <div style="text-align:right; color:var(--muted); font-variant-numeric:tabular-nums;">
@@ -1030,7 +1631,7 @@
 
   function renderGames() {
     const grid = document.getElementById('games-grid');
-    const list = ALL_GAMES.filter(g => currentFilter === 'all' || g.group === currentFilter);
+    const list = ALL_GAMES.filter(g => currentFilter === 'all' || g.nums.filter(n => selectedDraw.includes(n)).length >= 4);
 
     grid.innerHTML = list.map(g => {
       const hits = selectedDraw.length ? g.nums.filter(n => selectedDraw.includes(n)) : [];
@@ -1038,9 +1639,9 @@
       const sum = g.nums.reduce((a, b) => a + b, 0);
       const isWin = hits.length >= 4;
       let winTag = '';
-      if (hits.length === 6) winTag = '<span class="badge win">SENA! (1S + 6Q)</span>';
-      else if (hits.length === 5) winTag = '<span class="badge win">QUINA! (2Q + 5Qd)</span>';
-      else if (hits.length === 4) winTag = '<span class="badge win">QUADRA! (3Qd)</span>';
+      if (hits.length === 6) winTag = '<span class="badge win">SENA!</span>';
+      else if (hits.length === 5) winTag = '<span class="badge win">QUINA!</span>';
+      else if (hits.length === 4) winTag = '<span class="badge win">QUADRA!</span>';
       else if (selectedDraw.length === 6) winTag = `<span style="color:var(--muted);">${hits.length} acerto(s)</span>`;
 
       return `
@@ -1048,14 +1649,13 @@
           <div class="game-top">
             <div>
               <strong>Jogo #${g.id}</strong>
-              <span class="badge ${g.group.toLowerCase()}" style="margin-left:6px;">Grupo ${g.group}</span>
             </div>
-            <div>${winTag || `${even}P/${7 - even}I • Soma ${sum}`}</div>
+            <div>${winTag || `${even}P/${6 - even}I • Soma ${sum}`}</div>
           </div>
           <div class="balls">
             ${g.nums.map(n => {
               const hitCls = hits.includes(n) ? ' hit' : '';
-              return `<span class="ball ${g.group.toLowerCase()}${hitCls}">${pad(n)}</span>`;
+              return `<span class="ball a${hitCls}">${pad(n)}</span>`;
             }).join('')}
           </div>
         </div>
@@ -1073,9 +1673,8 @@
   });
 
   function copyGames(which) {
-    const subset = which === 'ALL' ? ALL_GAMES : ALL_GAMES.filter(g => g.group === which);
-    const text = subset.map(g => `${g.id}: ${g.nums.map(pad).join(' ')}`).join('\n');
-    navigator.clipboard.writeText(text).then(() => showToast(`Jogos (${which}) copiados!`));
+    const text = ALL_GAMES.map(g => `${g.id}: ${g.nums.map(pad).join(' ')}`).join('\n');
+    navigator.clipboard.writeText(text).then(() => showToast('Jogos copiados!'));
   }
 
   // ====== CONFERIDOR & BACKTEST ======
@@ -1154,22 +1753,21 @@
   function calcDrawStats(draw) {
     let senas = 0, quinas = 0, quadras = 0;
     let game6 = 0, game5 = 0, game4 = 0;
-    const inA = draw.filter(n => GROUP_A_VARS.includes(n)).length;
-    const inB = draw.filter(n => GROUP_B_VARS.includes(n)).length;
+    const inA = draw.filter(n => VARS.includes(n)).length;
 
     ALL_GAMES.forEach(g => {
       const hits = g.nums.filter(n => draw.includes(n)).length;
-      if (hits === 6) { game6++; senas += 1; quinas += 6; }
-      else if (hits === 5) { game5++; quinas += 2; quadras += 5; }
-      else if (hits === 4) { game4++; quadras += 3; }
+      if (hits === 6) { game6++; senas += 1; }
+      else if (hits === 5) { game5++; quinas += 1; }
+      else if (hits === 4) { game4++; quadras += 1; }
     });
-    return { senas, quinas, quadras, game6, game5, game4, inA, inB };
+    return { senas, quinas, quadras, game6, game5, game4, inA };
   }
 
   function evaluateDraw() {
     const box = document.getElementById('checker-summary');
     if (selectedDraw.length < 6) {
-      box.innerHTML = `<p style="color:var(--muted);">Selecione 6 dezenas no volante ao lado (faltam ${6 - selectedDraw.length}) para conferir todos os 30 jogos.</p>`;
+      box.innerHTML = `<p style="color:var(--muted);">Selecione 6 dezenas no volante ao lado (faltam ${6 - selectedDraw.length}) para conferir todos os jogos.</p>`;
       return;
     }
     const r = calcDrawStats(selectedDraw);
@@ -1182,9 +1780,7 @@
       </div>
       <p style="font-size:0.9rem; margin-bottom:12px;">
         Dezenas sorteadas dentro do bolão:
-        <strong style="color:#34d399;">${r.inA} no Grupo A</strong> e
-        <strong style="color:var(--gold-bright);">${r.inB} no Grupo B</strong>
-        (total ${r.inA + r.inB} de 6).
+        <strong style="color:#34d399;">${r.inA} de 6</strong> estão entre as 30 do bolão.
       </p>
       <div class="kpi-grid" style="grid-template-columns:repeat(3,1fr); gap:10px;">
         <div class="kpi" style="padding:12px; background:var(--bg-card-2);">
@@ -1219,7 +1815,7 @@
         <tr>
           <td><strong>${ed.year}</strong></td>
           <td>${ed.nums.map(pad).join(' ')}</td>
-          <td>A:${r.inA} | B:${r.inB}</td>
+          <td>${r.inA} de 6 no bolão</td>
           <td>${prem.length ? prem.join(', ') : '<span style="color:var(--muted)">—</span>'}</td>
         </tr>
       `;
